@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live TV · Stremio</title>
+<style>
+:root{color-scheme:dark;font:18px/1.5 system-ui;background:#101920;color:#f5f6ef}body{max-width:38rem;margin:10vh auto;padding:0 1.2rem}h1{font-size:clamp(2rem,7vw,3rem);line-height:1.05}h2{font-size:1.25rem;margin-top:2rem}a{color:#a7e8d0}a.primary{display:inline-block;background:#a7e8d0;color:#10271f;padding:.65rem 1rem;border-radius:.5rem;font-weight:650;text-decoration:none}input{width:95%;padding:.55rem;font:inherit}summary{cursor:pointer;margin-top:1rem}
+</style>
+<main><h1>Live TV</h1><p>Malta · Italy · Spain · United Kingdom</p>
+<p>Install once on your Stremio account. The main rows prioritise channels that responded in Malta. Find the remaining feeds in Discover under each country’s “other feeds” catalogue.</p>
+<a class="primary" id="install" href="manifest.json">Open in Stremio</a>
+<details><summary>Show the add-on address</summary><p>Copy this address into Stremio’s add-on search.</p><input id="url" aria-label="Add-on address" readonly></details>
+<p id="local" hidden>This laptop preview works on this computer. Use the hosted address for your phone and TV.</p>
+<h2>Films and series</h2><p>Cinemeta provides the Popular rows. For separate rows by platform, choose your services once in Streaming Catalogs. Playback options come from your existing setup. The platform rows show discovery picks and may vary from the Malta subscription line-up.</p>
+<a href="https://7a82163c306e-stremio-netflix-catalog-addon.baby-beamup.club/configure">Choose streaming platforms ↗</a></main>
+<script>
+const manifest = new URL("manifest.json", location.href);
+document.querySelector("#install").href = "stremio://" + manifest.host + manifest.pathname;
+document.querySelector("#url").value = manifest.href;
+document.querySelector("#local").hidden = !["localhost", "127.0.0.1"].includes(location.hostname);
+</script></html>

@@ -1,0 +1,49 @@
+name: Publish live TV
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+concurrency:
+  group: live-tv-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh and validate in isolation
+        if: github.event_name != 'push'
+        env:
+          BUILD_FROM: GitHub runner
+          PUBLIC_EDITION: "1"
+        run: |
+          python build.py "$RUNNER_TEMP/tv"
+          cp docs/index.html "$RUNNER_TEMP/tv/"
+          python verify.py "$RUNNER_TEMP/tv" --previous docs
+          rsync -a --delete "$RUNNER_TEMP/tv/" docs/
+          git add docs channels.tsv
+          if ! git diff --cached --quiet; then
+            git -c user.name=tv-refresh -c user.email=tv-refresh@users.noreply.github.com commit -m "Refresh TV sources"
+            git push origin HEAD:main
+          fi
+      - run: python verify.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
