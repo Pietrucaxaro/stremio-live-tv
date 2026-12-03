@@ -11,6 +11,9 @@ SRC = "https://iptv-org.github.io/iptv/countries/{}.m3u"
 INDEX = "https://iptv-org.github.io/iptv/index.m3u"
 FREETV = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
 FREETV_GROUP = {"mt": "Malta", "it": "Italy", "es": "Spain", "uk": "UK"}
+# Further single-country lists searched for the chosen channels (official broadcaster links / public FTA feeds).
+MORE_SOURCES = {"es": ["https://www.tdtchannels.com/lists/tv.m3u8"],
+                "it": ["https://raw.githubusercontent.com/Tundrak/IPTV-Italia/main/iptvitaplus.m3u"]}
 BUILD_FROM = os.environ.get("BUILD_FROM", "build host")
 TODAY = datetime.date.today().isoformat()
 MALTA_FILE = "checks_malta.json"   # results of the last run from a Malta connection
@@ -88,6 +91,13 @@ def main():
         items = parse(fetch(SRC.format(path)))
         known = {i["url"] for i in items}
         items += [i for i in freetv if i["group"] == FREETV_GROUP[code] and i["url"] not in known]
+        for extra_url in MORE_SOURCES.get(code, []):
+            try:
+                extra = parse(fetch(extra_url))
+            except Exception:
+                extra = []          # a missing optional list never stops the refresh
+            known = {i["url"] for i in items}
+            items += [i for i in extra if i["url"] not in known]
         want = EXTRA.get(code, [])
         seen = {i["url"] for i in items}
         items += [i for i in index if i["tvgid"].split("@")[0] in want and i["url"] not in seen]

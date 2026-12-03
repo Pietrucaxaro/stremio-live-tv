@@ -7,9 +7,9 @@ COUNTRIES = {"mt": "Malta", "it": "Italy", "es": "Spain", "uk": "United Kingdom"
 # The channel list, in display order. Names without a working free feed stay listed
 # so they appear automatically if one turns up; everything else is left out.
 CHANNELS = {
-    "mt": ["TVM", "TVM+", "ONE", "NET", "Parliament of Malta", "Med.TV", "Smash TV", "TVMsport+"],
+    "mt": ["TVM", "TVM+", "ONE", "NET", "Med.TV", "Smash TV", "TVMsport+"],
     "it": ["Rai 1", "Rai 2", "Rai 3", "Canale 5", "Italia 1", "Rete 4", "LA7", "TV8", "Nove", "20",
-           "Rai News 24", "TGCom24", "DMAX", "Rai Movie", "Rai 5", "La7 Cinema", "Mediaset Extra", "Giallo", "HGTV"],
+           "Rai News 24", "TGCom24", "DMAX", "Rai 4", "Rai Movie", "Rai 5", "La7 Cinema", "Mediaset Extra", "Giallo", "HGTV"],
     "es": ["La 1", "Antena 3", "Telecinco", "Cuatro", "laSexta", "La 2", "24 Horas", "Teledeporte", "Clan",
            "Nova", "Mega", "La Séptima", "DMAX", "Trece", "Telemadrid"],
     "uk": ["BBC One", "BBC Two", "ITV1", "Channel 4", "Channel 5", "Sky News", "BBC News", "GB News"],
