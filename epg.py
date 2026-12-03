@@ -13,7 +13,6 @@ GUIDE = {
     ("mt", "TVM+"): ("MT1", "TVMNEWS+.mt"),
     ("mt", "ONE"): ("MT1", "ONE.HD.mt"),
     ("mt", "NET"): ("MT1", "NET.HD.mt"),
-    ("mt", "TVMsport+"): ("MT1", "TVMSport+.mt"),
     ("mt", "Smash TV"): ("MT1", "Smash.TV.mt"),
     ("it", "Rai 1"): ("IT1", "Rai1.it"),
     ("it", "Rai 2"): ("IT1", "Rai2.it"),
