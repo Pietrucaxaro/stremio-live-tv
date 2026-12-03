@@ -63,7 +63,13 @@ def check(item):
     return 3, "failed"
 
 def fetch(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read().decode("utf-8", "ignore")
+    for attempt in range(3):   # the playlist host sometimes drops a large download mid-way
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=90).read().decode("utf-8", "ignore")
+        except Exception:
+            if attempt == 2:
+                raise
+            __import__("time").sleep(10)
 
 LABEL = {"ok": "Responded", "region": "Access restricted", "unverified": "No answer", "failed": "Failed"}
 
