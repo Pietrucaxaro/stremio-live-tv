@@ -467,9 +467,9 @@
 "evidence": "Malta (GO) full test: works"
 },
 "774f00fc4a494034e4f06766c7d32b1d9446a57790884998695c9f31cdff96f4": {
-"status": "unverified",
+"status": "region",
 "date": "2026-12-03",
-"evidence": "Malta (GO) full test: timeout"
+"evidence": "Malta (GO) test: geo-blocked: playlist 200, video segments 403 from Malta (GO)"
 },
 "b275064c34e155597d4de3715bfcde42e3aae8519747a3b320a8dd8e5c9f04ba": {
 "status": "ok",
@@ -1208,14 +1208,14 @@
 "evidence": "Malta (GO) full test: dead (404)"
 },
 "d9c3cdcc7c0ec164f455e06460ea6073de21b45fcd9c21cc031a3c10c14d2618": {
-"status": "unverified",
+"status": "region",
 "date": "2026-12-03",
-"evidence": "Malta (GO) full test: timeout"
+"evidence": "Malta (GO) test: geo-blocked: playlist 200, video segments 403 from Malta (GO)"
 },
 "7a40380170189d9d309e95b07253a5b236f5db2cca0ddc4449cd6963e53fba7c": {
-"status": "unverified",
+"status": "region",
 "date": "2026-12-03",
-"evidence": "Malta (GO) full test: timeout"
+"evidence": "Malta (GO) test: geo-blocked: playlist 200, video segments 403 from Malta (GO)"
 },
 "b75639f3f9dbc53bfc1f4d35169b30e18ae7b5f421370343aa217052df0b0feb": {
 "status": "failed",
@@ -1316,5 +1316,115 @@
 "status": "region",
 "date": "2026-12-03",
 "evidence": "Malta (GO) full test: geo-blocked (403)"
+},
+"9d9350de86c344d54af2ef83eba627ce34d1eb79e0972bdaec10474c4502c354": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.150:85/Antena3HD/index.m3u8: Connection timed out"
+},
+"50b15f8a88401e10f19bdc8b45979f0703a41fdbf792d7646bab3168898c803c": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.150:85/TeleCincoHD/index.m3u8: Connection timed out"
+},
+"56aacf1c9a54557d99d4660ba0e649c84c6d29714eca1909b81ec5dadf23c531": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.150:85/CuatroHD/index.m3u8: Connection timed out"
+},
+"0f6a6d9b38c16697d2b39075d177c4760eae60a9ff8a287271be959cfa59bdb0": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.150:85/LaSexta/index.m3u8: Connection timed out"
+},
+"d17e72c33c72dff77aabd7fb271f1b6ac24319cae6d042f98c4ac23f839095c3": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.157/nova/index.m3u8: Connection timed out"
+},
+"a1184c0e3209176065cd448e6a6d40d2eaea4328dda6ccf99993d3b4e2ad5490": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://185.189.225.149/mega/index.m3u8: Connection timed out"
+},
+"636d3e2752f0b0a80ef5e138c30cf354dcd024cf0a1ecb76aa2d7119b1827ea3": {
+"status": "region",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: geo-blocked (403)"
+},
+"3e1f3f63a4e39c09597c0335287ac89c25ff898984db6542ecd37aacf6110681": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (URLError): http://92.118.251.84:8080/UTV/index.m3u8: Connection timed out"
+},
+"0483b182078b412c9e68392acdc4d5f4c0ca42300c0d6848092ca51247764de5": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): us.ch/live/eds/channel5/browser-HLS8/channel5.m3u8: Input/output error"
+},
+"b3db5138f476d7c45afbd5c3917d986677f0696635ccd617654dac7c7411fd95": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): si.netplus.ch/live/eds/rai1/browser-HLS8/rai1.m3u8: Input/output error"
+},
+"bf893302103aecc7f7ecffeaf41695547d2c53edfd6ceada5cb192300443c788": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): si.netplus.ch/live/eds/rai2/browser-HLS8/rai2.m3u8: Input/output error"
+},
+"2544159bc267fde453f25c8548f2e6c8a7bb7354eba3a68ecc15bd676a3820ea": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): si.netplus.ch/live/eds/rai3/browser-HLS8/rai3.m3u8: Input/output error"
+},
+"6508652a9e9d2478381f8dfd84ce89ca1464b0ed8150e383c2d183e4357fb71c": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): .netplus.ch/live/eds/rete4/browser-HLS8/rete4.m3u8: Input/output error"
+},
+"4ac901e9449667d41aa434c5c7f2331e4dab83e18a93ed21231b3297836314dc": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): plus.ch/live/eds/canale5/browser-HLS8/canale5.m3u8: Input/output error"
+},
+"f01376fe726f784711b4e7028a56f47012ed1834cab67ab7f6e7336945a3338f": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): plus.ch/live/eds/italia1/browser-HLS8/italia1.m3u8: Input/output error"
+},
+"ca5ddd7bd60c8288afc4be1b19fd173028e0530d41eef04e3f4b1a2531a8064f": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): si.netplus.ch/live/eds/nove/browser-HLS8/nove.m3u8: Input/output error"
+},
+"6ef2ec12fe9ebc04a5b8f379e7bc019b8602ca5342da4004ab209e4c9469625f": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (TimeoutError): h/live/eds/dmaxitalia/browser-HLS8/dmaxitalia.m3u8: Input/output error"
+},
+"f89737d7c3a2f2bd25707f766edbbfb7adae725943862c6a877cd60a1bd568f1": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: timeout (75s)"
+},
+"8a22ce4daddb55f3299b800c54640aa4561f36d3b9dbd0c716380401dad94047": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (200): Output file #0 does not contain any stream"
+},
+"4696dd55187641dd03c08761fec42e988d370c7b1dd57ef81b41a16029a189c1": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (200): 2-41d66b526d6c_output_0.m3u8: Invalid data found when processing input"
+},
+"484643ed9d9ea11d053aea7575b8fd2ec0c0e744b8a2e2ad581bc047bb9c1ab3": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (200): -4537-9f1a-fe8b4216afbb.m3u8: Invalid data found when processing input"
+},
+"a49866f0324d5d19ad656da97abfaa20bfd24e65dde47d85bd477c52a0ac3cfe": {
+"status": "failed",
+"date": "2026-12-03",
+"evidence": "Malta (GO) test: dead (503): el(skynews)/index_1080-30.m3u8: Server returned 5XX Server Error reply"
 }
 }

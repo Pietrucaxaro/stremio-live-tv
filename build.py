@@ -128,6 +128,16 @@ def main():
         metas = []
         for key, srcs in chans.items():
             srcs.sort(key=lambda s: (not (s.get("malta") or {}).get("status") == "ok", s["status"] != "ok", s["rank"]))
+            if public:
+                # Publish only feeds proven from Malta: at most four, different providers first.
+                ok = [x for x in srcs if (x.get("malta") or {}).get("status") == "ok"]
+                host = lambda x: re.sub(r"^https?://([^/:]+).*", r"\1", x["url"]).split(".", 1)[-1]
+                picked, hosts = [], set()
+                for x in ok:
+                    if host(x) not in hosts:
+                        picked.append(x); hosts.add(host(x))
+                picked += [x for x in ok if x not in picked]
+                srcs = picked[:4] or srcs[:1]   # a channel with no proven feed is dropped later in catalogues.py
             cid = f"dlatv_{code}_{key}"
             logo = next((s["logo"] for s in srcs if s["logo"]), "")
             name = clean(srcs[0]["name"])
