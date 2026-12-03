@@ -46,6 +46,7 @@ def parse(text):
     return items
 
 def clean(name):
+    name = re.sub(r"[\u24b6-\u24e9]", "", name)   # Free-TV markers such as Ⓢ (SD) and Ⓖ (geo-blocked)
 
     n = re.sub(r"\[[^\]]*\]|\([^)]*\)", "", name)
     n = re.sub(r"\s+(HD|SD|FHD|UHD)$", "", n.strip(), flags=re.I)

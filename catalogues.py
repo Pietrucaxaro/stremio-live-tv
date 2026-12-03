@@ -1,5 +1,6 @@
 """Keep only the chosen channels and arrange them in Stremio's country rows."""
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -15,6 +16,11 @@ CHANNELS = {
     "uk": ["BBC One", "BBC Two", "ITV1", "Channel 4", "Channel 5", "Sky News", "BBC News", "GB News"],
 }
 PRIORITIES = CHANNELS   # name kept for older scripts
+
+
+def key(name):
+    """Compare names ignoring case, spaces and hyphens, so 'La Sexta' matches 'laSexta' and 'ITV 1' matches 'ITV1'."""
+    return re.sub(r"[\s\-]+", "", name.casefold())
 
 
 def read(path):
@@ -36,17 +42,17 @@ def prepare(site, checks):
         other = folder / (key + "_review") / "genre=Unverified.json"
         if other.exists():
             records += read(other)["metas"]
-        order = {name.casefold(): i for i, name in enumerate(CHANNELS[country])}
+        order = {key(name): i for i, name in enumerate(CHANNELS[country])}
         chosen = {}
         for meta in records:
-            n = meta["name"].casefold()
+            n = key(meta["name"])
             if n not in order or n in chosen:
                 continue
             streams = read(site / "stream/tv" / (meta["id"] + ".json"))["streams"]
             # Show a channel only once one of its feeds has actually responded from Malta.
             if any(checks.get(s["url"], {}).get("status") == "ok" for s in streams):
                 chosen[n] = meta
-        metas = sorted(chosen.values(), key=lambda m: order[m["name"].casefold()])
+        metas = sorted(chosen.values(), key=lambda m: order[key(m["name"])])
         for m in metas:
             streams = read(site / "stream/tv" / (m["id"] + ".json"))["streams"]
             if not streams:
@@ -54,7 +60,7 @@ def prepare(site, checks):
             keep_ids.add(m["id"])
         save(folder / (key + ".json"), {"metas": metas})
         catalogues.append({"id": key, "type": "tv", "name": label})
-        missing = [n for n in CHANNELS[country] if n.casefold() not in chosen]
+        missing = [n for n in CHANNELS[country] if key(n) not in chosen]
         print(f"{label}: {len(metas)} channels" + (f" (no working feed yet: {', '.join(missing)})" if missing else ""))
     # Drop everything that is not on the list, including the old 'other feeds' rows.
     for path in list((site / "catalog/tv").rglob("*.json")):

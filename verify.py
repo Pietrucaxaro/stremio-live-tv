@@ -2,7 +2,7 @@
 import argparse
 from pathlib import Path
 from urllib.parse import urlsplit
-from catalogues import CHANNELS, COUNTRIES, ROOT, read
+from catalogues import CHANNELS, COUNTRIES, ROOT, key, read
 
 
 def inspect(site):
@@ -47,9 +47,9 @@ if __name__ == "__main__":
         def listed(site):
             out = {}
             for code in COUNTRIES:
-                wanted = {n.casefold() for n in CHANNELS[code]}
+                wanted = {key(n) for n in CHANNELS[code]}
                 metas = read(site / "catalog/tv" / f"dlatv_{code}.json")["metas"]
-                out[code] = {m["name"].casefold() for m in metas} & wanted
+                out[code] = {key(m["name"]) for m in metas} & wanted
             return out
         now, before = listed(args.site), listed(args.previous)
         for code in COUNTRIES:
