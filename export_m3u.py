@@ -2,13 +2,15 @@
 import json
 from pathlib import Path
 
+from epg import guide_id
+
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "docs"
 COUNTRIES = [("mt", "Malta"), ("it", "Italy"), ("es", "Spain"), ("uk", "United Kingdom")]
 
 
 def main():
-    lines = ["#EXTM3U"]
+    lines = ['#EXTM3U url-tvg="https://pietrucaxaro.github.io/stremio-live-tv/epg.xml.gz"']
     for code, label in COUNTRIES:
         for meta in json.loads((SITE / f"catalog/tv/dlatv_{code}.json").read_text("utf-8"))["metas"]:
             streams = json.loads((SITE / f"stream/tv/{meta['id']}.json").read_text("utf-8"))["streams"]
@@ -16,7 +18,8 @@ def main():
                 continue
             s = streams[0]
             logo = f' tvg-logo="{meta["logo"]}"' if meta.get("logo") else ""
-            lines.append(f'#EXTINF:-1 tvg-id="{meta["id"]}"{logo} group-title="{label}",{meta["name"]}')
+            tvg = guide_id(code, meta["name"]) or meta["id"]
+            lines.append(f'#EXTINF:-1 tvg-id="{tvg}"{logo} group-title="{label}",{meta["name"]}')
             for k, v in (s.get("behaviorHints", {}).get("proxyHeaders", {}).get("request", {}) or {}).items():
                 opt = {"Referer": "http-referrer", "User-Agent": "http-user-agent"}.get(k)
                 if opt:

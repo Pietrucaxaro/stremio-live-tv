@@ -4,6 +4,7 @@ on:
     branches: [main]
   schedule:
     - cron: '17 4 * * 1'
+    - cron: '41 3 * * *'   # daily: TV guide only
   workflow_dispatch:
 concurrency:
   group: live-tv-pages
@@ -26,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Refresh and validate in isolation
-        if: github.event_name != 'push'
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '17 4 * * 1')
         env:
           BUILD_FROM: GitHub runner
           PUBLIC_EDITION: "1"
@@ -42,6 +43,10 @@ jobs:
             git push origin HEAD:main
           fi
       - run: python verify.py
+      - name: Build the TV guide
+        run: |
+          python epg.py
+          cp epg.xml.gz docs/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
