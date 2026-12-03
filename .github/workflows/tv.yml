@@ -35,7 +35,8 @@ jobs:
           cp docs/index.html "$RUNNER_TEMP/tv/"
           python verify.py "$RUNNER_TEMP/tv" --previous docs
           rsync -a --delete "$RUNNER_TEMP/tv/" docs/
-          git add docs channels.tsv
+          python export_m3u.py
+          git add docs channels.tsv live-tv.m3u
           if ! git diff --cached --quiet; then
             git -c user.name=tv-refresh -c user.email=tv-refresh@users.noreply.github.com commit -m "Refresh TV sources"
             git push origin HEAD:main
