@@ -7,7 +7,8 @@ COUNTRIES = {"mt": "Malta", "it": "Italy", "es": "Spain", "uk": "United Kingdom"
 PRIORITIES = {
     "mt": ["TVM", "TVM+", "ONE", "NET", "Parliament of Malta", "Med.TV"],
     "it": ["Rai 1", "Rai 2", "Rai 3", "Canale 5", "Italia 1", "Rete 4", "LA7", "Rai News 24", "TV8", "Nove"],
-    "es": ["La 1", "La 2", "24 Horas", "Teledeporte", "Clan", "Telemadrid", "Canal Sur"],
+    "es": ["La 1", "Antena 3", "Telecinco", "Cuatro", "laSexta", "La 2", "La Séptima",
+           "Nova", "Mega", "24 Horas", "Teledeporte", "Clan", "Telemadrid", "Canal Sur"],
     "uk": ["BBC One", "BBC Two", "Channel 4", "Sky News", "ITV1", "Channel 5"],
 }
 
