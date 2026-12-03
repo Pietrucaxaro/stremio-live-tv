@@ -2,14 +2,14 @@
 import argparse
 from pathlib import Path
 from urllib.parse import urlsplit
-from catalogues import COUNTRIES, ROOT, read
+from catalogues import CHANNELS, COUNTRIES, ROOT, read
 
 
 def inspect(site):
     manifest = read(site / "manifest.json")
     expected = {"dlatv_" + code for code in COUNTRIES}
     declared = [c["id"] for c in manifest["catalogs"]]
-    if set(declared) != expected | {cid + "_review" for cid in expected} or len(declared) != 8:
+    if set(declared) != expected or len(declared) != 4:
         raise ValueError("Missing or repeated country catalogue")
     counts = dict.fromkeys(expected, 0)
     seen = set()
@@ -17,6 +17,8 @@ def inspect(site):
         cid = catalog["id"]
         base = cid.removesuffix("_review")
         route = cid + ("/genre=Unverified.json" if cid != base else ".json")
+        if cid != base:
+            continue
         for meta in read(site / "catalog/tv" / route)["metas"]:
             key = meta["id"]
             if key in seen or not key.startswith(base + "_") or "/" in key or "\\" in key:
@@ -39,8 +41,18 @@ if __name__ == "__main__":
     parser.add_argument("site", type=Path, nargs="?", default=ROOT / "docs")
     parser.add_argument("--previous", type=Path)
     args = parser.parse_args()
-    counts = inspect(args.site)
+    inspect(args.site)
     if args.previous:
-        for country, old in inspect(args.previous).items():
-            if counts[country] < old * 0.8:
-                raise SystemExit(f"Unexpected loss of channels in {country}. Keeping published snapshot.")
+        # Compare only listed channels, so trimming the list is never mistaken for a failed refresh.
+        def listed(site):
+            out = {}
+            for code in COUNTRIES:
+                wanted = {n.casefold() for n in CHANNELS[code]}
+                metas = read(site / "catalog/tv" / f"dlatv_{code}.json")["metas"]
+                out[code] = {m["name"].casefold() for m in metas} & wanted
+            return out
+        now, before = listed(args.site), listed(args.previous)
+        for code in COUNTRIES:
+            lost = before[code] - now[code]
+            if before[code] and len(lost) > len(before[code]) * 0.2:
+                raise SystemExit(f"Unexpected loss of channels in {code}: {sorted(lost)}. Keeping published snapshot.")
