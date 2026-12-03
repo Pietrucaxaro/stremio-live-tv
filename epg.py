@@ -15,6 +15,7 @@ GUIDE = {
     ("mt", "NET"): ("MT1", "NET.HD.mt"),
     ("mt", "Parliament of Malta"): ("MT1", "Parliament.Channel.mt"),
     ("mt", "TVMsport+"): ("MT1", "TVMSport+.mt"),
+    ("mt", "Smash TV"): ("MT1", "Smash.TV.mt"),
     ("it", "Rai 1"): ("IT1", "Rai1.it"),
     ("it", "Rai 2"): ("IT1", "Rai2.it"),
     ("it", "Rai 3"): ("IT1", "Rai3.it"),
@@ -45,6 +46,8 @@ GUIDE = {
     ("uk", "BBC Two"): ("UK1", "BBC.Two.HD.uk"),
     ("uk", "Channel 4"): ("UK1", "Channel.4.HD.uk"),
     ("uk", "Sky News"): ("UK1", "Sky.News.HD.uk"),
+    ("uk", "BBC News"): ("UK1", "BBC.NEWS.HD.uk"),
+    ("uk", "GB News"): ("UK1", "GB.News.HD.uk"),
 }
 
 

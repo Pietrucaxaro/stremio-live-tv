@@ -9,6 +9,8 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "docs"
 COUNTRIES = [("mt", "Malta", "mt"), ("it", "Italy", "it"), ("es", "Spain", "es"), ("uk", "United Kingdom", "uk")]
 SRC = "https://iptv-org.github.io/iptv/countries/{}.m3u"
 INDEX = "https://iptv-org.github.io/iptv/index.m3u"
+FREETV = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+FREETV_GROUP = {"mt": "Malta", "it": "Italy", "es": "Spain", "uk": "UK"}
 BUILD_FROM = os.environ.get("BUILD_FROM", "build host")
 TODAY = datetime.date.today().isoformat()
 MALTA_FILE = "checks_malta.json"   # results of the last run from a Malta connection
@@ -80,9 +82,12 @@ def main():
     public_checks = json.loads(Path("public_checks.json").read_bytes()) if public else {}
     in_malta = BUILD_FROM.lower().startswith("malta")
     index = parse(fetch(INDEX)) if any(EXTRA.values()) else []
+    freetv = parse(fetch(FREETV))
     catalogs, report, new_malta = [], ["country\tchannel\tsource\thost\tresult\tchecked_from\tdate\tmalta_result\tmalta_date"], {}
     for code, label, path in COUNTRIES:
         items = parse(fetch(SRC.format(path)))
+        known = {i["url"] for i in items}
+        items += [i for i in freetv if i["group"] == FREETV_GROUP[code] and i["url"] not in known]
         want = EXTRA.get(code, [])
         seen = {i["url"] for i in items}
         items += [i for i in index if i["tvgid"].split("@")[0] in want and i["url"] not in seen]

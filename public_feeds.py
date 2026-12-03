@@ -20,6 +20,7 @@ def shareable(url):
         return False
     if re.search(r"token|passwd|password|signature|secret|credential|hdnts|hdnea|/tok_", parsed.path, re.I):
         return False
-    if re.search(r"/(live|movie|series)/[^/]+/[^/]+/\d+(\.\w+)?$", parsed.path):   # Xtream-style user/pass path
+    public_players = ("smashmalta.com",)   # broadcaster web players whose paths only look like panel logins
+    if not parsed.hostname.endswith(public_players) and re.search(r"/(live|movie|series)/[^/]+/[^/]+/\d+(\.\w+)?$", parsed.path):   # Xtream-style user/pass path
         return False
     return True
