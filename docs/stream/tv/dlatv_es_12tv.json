@@ -1,1 +1,0 @@
-{"streams": [{"url": "https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8", "name": "Source 1", "title": "12tv (1080p)\nResponded from GitHub runner, 2026-12-03", "behaviorHints": {"notWebReady": true, "proxyHeaders": {"request": {"Referer": "https://www.12tv.es/"}}}}]}
