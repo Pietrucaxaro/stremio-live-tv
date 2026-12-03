@@ -35,7 +35,7 @@ def inspect(site):
             if read(site / "meta/tv" / (key + ".json"))["meta"] != meta:
                 raise ValueError(f"Metadata mismatch for {key}")
             feeds = read(site / "stream/tv" / (key + ".json"))["streams"]
-            if not feeds or any(urlsplit(s["url"]).scheme not in {"https", "http"} for s in feeds):
+            if not feeds or any(("ytId" not in s) and urlsplit(s.get("url", "")).scheme not in {"https", "http"} for s in feeds):
                 raise ValueError(f"Invalid sources for {key}")
             counts[base] += 1
     if not all(counts.values()) or not (site / "index.html").is_file():

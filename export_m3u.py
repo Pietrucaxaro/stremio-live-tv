@@ -14,6 +14,7 @@ def main():
     for code, label in COUNTRIES:
         for meta in json.loads((SITE / f"catalog/tv/dlatv_{code}.json").read_text("utf-8"))["metas"]:
             streams = json.loads((SITE / f"stream/tv/{meta['id']}.json").read_text("utf-8"))["streams"]
+            streams = [x for x in streams if "url" in x]   # YouTube-only channels cannot go in an M3U playlist
             if not streams:
                 continue
             s = streams[0]
