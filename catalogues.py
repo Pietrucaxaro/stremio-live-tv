@@ -36,10 +36,10 @@ def prepare(site, checks):
     manifest = read(site / "manifest.json")
     catalogues, keep_ids = [], set()
     for country, label in COUNTRIES.items():
-        key = "dlatv_" + country
+        cat_id = "dlatv_" + country
         folder = site / "catalog/tv"
-        records = read(folder / (key + ".json"))["metas"]
-        other = folder / (key + "_review") / "genre=Unverified.json"
+        records = read(folder / (cat_id + ".json"))["metas"]
+        other = folder / (cat_id + "_review") / "genre=Unverified.json"
         if other.exists():
             records += read(other)["metas"]
         order = {key(name): i for i, name in enumerate(CHANNELS[country])}
@@ -58,8 +58,8 @@ def prepare(site, checks):
             if not streams:
                 raise ValueError(f"Incomplete channel {m['id']}")
             keep_ids.add(m["id"])
-        save(folder / (key + ".json"), {"metas": metas})
-        catalogues.append({"id": key, "type": "tv", "name": label})
+        save(folder / (cat_id + ".json"), {"metas": metas})
+        catalogues.append({"id": cat_id, "type": "tv", "name": label})
         missing = [n for n in CHANNELS[country] if key(n) not in chosen]
         print(f"{label}: {len(metas)} channels" + (f" (no working feed yet: {', '.join(missing)})" if missing else ""))
     # Drop everything that is not on the list, including the old 'other feeds' rows.

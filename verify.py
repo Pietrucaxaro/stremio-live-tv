@@ -5,6 +5,12 @@ from urllib.parse import urlsplit
 from catalogues import CHANNELS, COUNTRIES, ROOT, key, read
 
 
+def catalog_key_name(base, name):
+    """True when a published channel is not on the chosen list (guards against an unfiltered build)."""
+    code = base.removeprefix("dlatv_")
+    return key(name) not in {key(n) for n in CHANNELS.get(code, [])}
+
+
 def inspect(site):
     manifest = read(site / "manifest.json")
     expected = {"dlatv_" + code for code in COUNTRIES}
@@ -24,6 +30,8 @@ def inspect(site):
             if key in seen or not key.startswith(base + "_") or "/" in key or "\\" in key:
                 raise ValueError(f"Unexpected channel ID {key}")
             seen.add(key)
+            if catalog_key_name(base, meta["name"]):
+                raise ValueError(f"Channel not on the list: {meta['name']}")
             if read(site / "meta/tv" / (key + ".json"))["meta"] != meta:
                 raise ValueError(f"Metadata mismatch for {key}")
             feeds = read(site / "stream/tv" / (key + ".json"))["streams"]
