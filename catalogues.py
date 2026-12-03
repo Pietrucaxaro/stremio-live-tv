@@ -5,11 +5,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 COUNTRIES = {"mt": "Malta", "it": "Italy", "es": "Spain", "uk": "United Kingdom"}
 PRIORITIES = {
-    "mt": ["TVM", "TVM+", "ONE", "NET", "Parliament of Malta", "Med.TV"],
-    "it": ["Rai 1", "Rai 2", "Rai 3", "Canale 5", "Italia 1", "Rete 4", "LA7", "Rai News 24", "TV8", "Nove"],
-    "es": ["La 1", "Antena 3", "Telecinco", "Cuatro", "laSexta", "La 2", "La Séptima",
-           "Nova", "Mega", "24 Horas", "Teledeporte", "Clan", "Telemadrid", "Canal Sur"],
-    "uk": ["BBC One", "BBC Two", "Channel 4", "Sky News", "ITV1", "Channel 5"],
+    "mt": ["TVM", "TVM+", "ONE", "NET", "Parliament of Malta", "Med.TV", "Smash TV"],
+    "it": ["Rai 1", "Rai 2", "Rai 3", "Canale 5", "Italia 1", "Rete 4", "LA7", "TV8", "Nove", "Rai News 24",
+           "TGCom24", "Real Time", "DMAX", "Rai Movie", "Rai 5", "Rai Storia", "La7 Cinema", "Mediaset Extra",
+           "Giallo", "Food Network", "HGTV", "Boing", "Cartoonito", "Super!"],
+    "es": ["La 1", "Antena 3", "Telecinco", "Cuatro", "laSexta", "La 2", "24 Horas", "Teledeporte", "Clan",
+           "Nova", "Mega", "Telemadrid", "Canal Sur Andalucia", "Trece", "DMAX", "3CatInfo", "A Punt",
+           "Real Madrid TV", "La Séptima"],
+    "uk": ["BBC One", "BBC Two", "ITV1", "Channel 4", "Channel 5", "Sky News", "TalkTV", "GB News", "Sky News Weather"],
 }
 
 

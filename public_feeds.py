@@ -9,20 +9,17 @@ def fingerprint(url):
 
 
 def shareable(url):
+    """Publish any plain stream address; leave out only those carrying a signed pass or a login."""
     parsed = urlsplit(url)
-    if parsed.scheme != "https" or not parsed.hostname or parsed.netloc != parsed.hostname:
+    if parsed.scheme not in ("https", "http") or not parsed.hostname:
         return False
-    if parsed.query or parsed.fragment or not parsed.path.lower().endswith((".m3u8", ".mpd")):
+    if parsed.username or parsed.password:                      # user:pass@host
         return False
-    parts = parsed.path.strip("/").split("/")
-    if not all(re.fullmatch(r"[a-zA-Z0-9._-]{1,48}", part) for part in parts):
+    signed = r"(^|[&?])(hdnts|hdnea|token|tok|sec|auth|signature|sig|policy|key-pair-id|expires|exp|st|e)="
+    if re.search(signed, parsed.query, re.I):
         return False
-    if re.search(r"token|passwd|password|signature|secret|credential|hdnts|hdnea|/user/|/auth/", parsed.path, re.I):
+    if re.search(r"token|passwd|password|signature|secret|credential|hdnts|hdnea|/tok_", parsed.path, re.I):
         return False
-    if any(re.search(r"[a-f0-9]{16,}|[A-Za-z0-9]{25,}", part, re.I) for part in parts):
+    if re.search(r"/(live|movie|series)/[^/]+/[^/]+/\d+(\.\w+)?$", parsed.path):   # Xtream-style user/pass path
         return False
-    # Only conventional playlist paths on these known public video hosts.
-    domains = ("rtve.es", "streamlock.net", "streamhoster.com", "akamaized.net",
-               "streamshow.it", "cdnmedia.tv", "3catdirectes.cat", "etbon.eus",
-               "cdn-redge.media", "antik.sk", "streamingconnect.tv", "msvdn.net")
-    return any(parsed.hostname == d or parsed.hostname.endswith("." + d) for d in domains)
+    return True

@@ -82,7 +82,7 @@ def main():
         items += [i for i in index if i["tvgid"].split("@")[0] in want and i["url"] not in seen]
         items = [i for i in items if not PAY.search(i["name"])]
         if public:
-            items = [i for i in items if shareable(i["url"]) and not i["headers"]]
+            items = [i for i in items if shareable(i["url"])]
             for item in items:
                 status = public_checks.get(fingerprint(item["url"]))
                 if status:
