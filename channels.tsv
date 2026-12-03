@@ -10,7 +10,7 @@ it	7 RadioVisione	1	stream10.xdevel.com	Failed	GitHub runner	2026-12-03
 it	12 TV Parma	1	5929b138b139d.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	16 Anni e Incinta	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 it	20	1	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
-it	50 Canale	1	load-balancer.azotosolutions.com	No answer	GitHub runner	2026-12-03		
+it	50 Canale	1	load-balancer.azotosolutions.com	Responded	GitHub runner	2026-12-03		
 it	51 Radio TV	1	wms.shared.streamshow.it	Responded	GitHub runner	2026-12-03		
 it	70-80 TV	1	585b674743bbb.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	111 TV	1	5db313b643fd8.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
@@ -244,9 +244,9 @@ it	San Marino RTV	1	d2hrvno5bw6tg2.cloudfront.net	Responded	GitHub runner	2026-1
 it	San Marino RTV Sport	1	d2hrvno5bw6tg2.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	Senato TV	1	senato-live.morescreens.com	Responded	GitHub runner	2026-12-03		
 it	Sophia TV	1	bild-und-ton.stream	Responded	GitHub runner	2026-12-03		
-it	Sportitalia 24	1	di-yx2saj20.vo.lswcdn.net	Failed	GitHub runner	2026-12-03		
+it	Sportitalia 24	1	di-yx2saj20.vo.lswcdn.net	Access restricted	GitHub runner	2026-12-03		
 it	Sportitalia	1	edge-001.streamup.eu	No answer	GitHub runner	2026-12-03		
-it	Sportitalia Motori	1	di-yx2saj20.vo.lswcdn.net	Failed	GitHub runner	2026-12-03		
+it	Sportitalia Motori	1	di-yx2saj20.vo.lswcdn.net	Access restricted	GitHub runner	2026-12-03		
 it	Sportitalia Solocalcio	1	distribution.sportitalialive.it	Responded	GitHub runner	2026-12-03		
 it	Stereo 5 TV	1	stream1.aswifi.it	Responded	GitHub runner	2026-12-03		
 it	Storie Criminali	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
@@ -753,7 +753,7 @@ uk	Ghost Hunters	1	amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv	Re
 uk	GOD TV	1	cdn.pishow.tv	Responded	GitHub runner	2026-12-03		
 uk	GREAT! movies	1	amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	GREAT! romance	1	amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
-uk	Hala London	1	halalondon-live.ercdn.net	Failed	GitHub runner	2026-12-03		
+uk	Hala London	1	halalondon-live.ercdn.net	Responded	GitHub runner	2026-12-03		
 uk	Hell's Kitchen	1	amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	Hellenic TV	1	l5.cloudskep.com	Responded	GitHub runner	2026-12-03		
 uk	Highway to Heaven	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
