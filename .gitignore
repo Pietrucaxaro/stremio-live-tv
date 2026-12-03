@@ -1,3 +1,5 @@
 epg.xml.gz
 docs/epg.xml.gz
 __pycache__/
+epg.xml
+docs/epg.xml

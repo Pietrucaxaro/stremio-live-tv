@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://pietrucaxaro.github.io/stremio-live-tv/epg.xml.gz"
+#EXTM3U url-tvg="https://pietrucaxaro.github.io/stremio-live-tv/epg.xml"
 #EXTINF:-1 tvg-id="TVM.HD.mt" tvg-logo="https://i.imgur.com/V0iMsED.png" group-title="Malta",TVM
 http://80.79.6.221:25461/smash/public/19
 #EXTINF:-1 tvg-id="TVMNEWS+.mt" tvg-logo="https://i.imgur.com/CFcst4g.png" group-title="Malta",TVM+

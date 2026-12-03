@@ -10,7 +10,7 @@ COUNTRIES = [("mt", "Malta"), ("it", "Italy"), ("es", "Spain"), ("uk", "United K
 
 
 def main():
-    lines = ['#EXTM3U url-tvg="https://pietrucaxaro.github.io/stremio-live-tv/epg.xml.gz"']
+    lines = ['#EXTM3U url-tvg="https://pietrucaxaro.github.io/stremio-live-tv/epg.xml"']
     for code, label in COUNTRIES:
         for meta in json.loads((SITE / f"catalog/tv/dlatv_{code}.json").read_text("utf-8"))["metas"]:
             streams = json.loads((SITE / f"stream/tv/{meta['id']}.json").read_text("utf-8"))["streams"]

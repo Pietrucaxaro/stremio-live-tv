@@ -73,7 +73,8 @@ def main():
     out.extend(programmes)
     raw = ET.tostring(out, encoding="utf-8", xml_declaration=True)
     (ROOT / "epg.xml.gz").write_bytes(gzip.compress(raw, mtime=0))
-    print(f"epg.xml.gz: {len(channels)} channels, {len(programmes)} programmes")
+    (ROOT / "epg.xml").write_bytes(raw)   # plain copy for players that cannot unpack .gz (e.g. the M3U/EPG addon)
+    print(f"epg.xml(.gz): {len(channels)} channels, {len(programmes)} programmes")
     if len(channels) < len({g for _, g in GUIDE.values()}) * 0.7:
         raise SystemExit("Guide source lost too many channels")
 
