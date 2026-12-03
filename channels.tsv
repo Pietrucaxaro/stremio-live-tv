@@ -4,16 +4,16 @@ mt	NET	1	80.79.6.221:25461	Access restricted	GitHub runner	2026-12-03	Responded	
 mt	ONE	1	2-fss-1.streamhoster.com	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 mt	Parliament of Malta	1	80.79.6.221:25461	Access restricted	GitHub runner	2026-12-03	Responded	2026-12-03
 mt	Smash TV	1	stream.smashmalta.com	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-mt	Smash TV	2	stream.smashmalta.com:25463	Failed	GitHub runner	2026-12-03		
+mt	Smash TV	2	stream.smashmalta.com:25463	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 mt	TVM	1	80.79.6.221:25461	Access restricted	GitHub runner	2026-12-03	Responded	2026-12-03
-mt	TVM	2	www.youtube.com	Failed	GitHub runner	2026-12-03		
+mt	TVM	2	www.youtube.com	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 mt	TVM+	1	80.79.6.221:25461	Access restricted	GitHub runner	2026-12-03	Responded	2026-12-03
 it	7 Gold	1	streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	7 RadioVisione	1	stream10.xdevel.com	Failed	GitHub runner	2026-12-03		
 it	12 TV Parma	1	5929b138b139d.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	16 Anni e Incinta	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
-it	20	1	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
-it	50 Canale	1	load-balancer.azotosolutions.com	Responded	GitHub runner	2026-12-03		
+it	20	1	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
+it	50 Canale	1	load-balancer.azotosolutions.com	No answer	GitHub runner	2026-12-03		
 it	51 Radio TV	1	wms.shared.streamshow.it	Responded	GitHub runner	2026-12-03		
 it	70-80 TV	1	585b674743bbb.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	111 TV	1	5db313b643fd8.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
@@ -33,7 +33,7 @@ it	Antenna Sud Extra	1	live-antennasud.cdn.netrw.it	Responded	GitHub runner	2026
 it	Antenna Sud Extra	2	live.antennasudwebtv.it:9443	No answer	GitHub runner	2026-12-03		
 it	Antenna Tre	1	59d8c0cee6f3d.streamlock.net	No answer	GitHub runner	2026-12-03	Access restricted	2026-12-03
 it	Aurora Arte	1	59d7d6f47d7fc.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Azzurra TV	1	ed05.top-ix.org	Responded	GitHub runner	2026-12-03		
+it	Azzurra TV	1	ed05.top-ix.org	Failed	GitHub runner	2026-12-03		
 it	BeJoy.kids	1	stream.paroledivita.org	Responded	GitHub runner	2026-12-03		
 it	Bergamo TV	1	db142859fd5541b09de25d6507f1f2d3.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Bergamo TV	2	db142859fd5541b09de25d6507f1f2d3.msvdn.net	Responded	GitHub runner	2026-12-03		
@@ -50,9 +50,9 @@ it	Calabria TV	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03
 it	Camera dei Deputati	1	video-ar.radioradicale.it	Responded	GitHub runner	2026-12-03		
 it	Canale 2 Altamura	1	59d7d6f47d7fc.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Canale 5	1	n-5-1.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Canale 5	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Canale 5	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Canale 5	4	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
+it	Canale 5	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Canale 5	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Canale 5	4	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Canale 7	1	wms.shared.streamshow.it	Responded	GitHub runner	2026-12-03		
 it	Canale 7	2	wms.shared.streamshow.it:80	Responded	GitHub runner	2026-12-03		
 it	Canale 8	1	wms.shared.streamshow.it	Responded	GitHub runner	2026-12-03		
@@ -76,13 +76,13 @@ it	Deluxe 139	1	59d7d6f47d7fc.streamlock.net	Responded	GitHub runner	2026-12-03	
 it	DI.TV 80	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	DMAX	1	streaming.aurora.enhanced.live	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	DMAX	2	102.129.186.182:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	DMAX	3	amg16146-wbdi-amg16146c8-samsung-it-1841.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
+it	DMAX	3	amg16146-wbdi-amg16146c8-samsung-it-1841.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Donna TV	1	sportitaliaamd.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 it	Donna TV	2	streaming.softwarecreation.it	No answer	GitHub runner	2026-12-03		
 it	Donna TV	3	5f11919dca3bd.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Elive TV Brescia	1	59d7d6f47d7fc.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Entella TV	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Entella TV	2	5f22d76e220e1.streamlock.net:443	No answer	GitHub runner	2026-12-03		
+it	Entella TV	2	5f22d76e220e1.streamlock.net:443	Responded	GitHub runner	2026-12-03		
 it	Espansione TV	1	b53136fc0d724da78cac7754d601393d.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Espansione TV	2	srvx1.selftv.video	Responded	GitHub runner	2026-12-03		
 it	Esperia TV	1	wms.shared.streamshow.it	Responded	GitHub runner	2026-12-03		
@@ -101,7 +101,7 @@ it	Food Network	2	amg16146-wbdi-amg16146c3-samsung-it-1836.playouts.now.amagi.tv
 it	Gambero Rosso Channel	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 it	Geordie Shore	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 it	Giallo	1	streaming.aurora.enhanced.live	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Giallo	2	amg16146-wbdi-amg16146c5-samsung-it-1838.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
+it	Giallo	2	amg16146-wbdi-amg16146c5-samsung-it-1838.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Giornale Radio TV	1	5f204aff97bee.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Giovanni Paolo TV	1	media2021.rtvweb.com	No answer	GitHub runner	2026-12-03		
 it	Giovanni Paolo TV	2	media2021.rtvweb.com	No answer	GitHub runner	2026-12-03		
@@ -120,9 +120,9 @@ it	Iris	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-1
 it	Iris	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
 it	Iris	3	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
 it	Italia 1	1	n-5-1.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Italia 1	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Italia 1	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Italia 1	4	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
+it	Italia 1	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Italia 1	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Italia 1	4	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Italia 2	1	59d7d6f47d7fc.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Italia 2	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
 it	Italia 2	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
@@ -132,17 +132,17 @@ it	Italia 7	2	5f11919dca3bd.streamlock.net	Failed	GitHub runner	2026-12-03
 it	Italian Fishing TV	1	fms.premio.link	Responded	GitHub runner	2026-12-03		
 it	Italiana	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	Iunior TV	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Iunior TV	2	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Iunior TV	2	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Juwelo	1	sdn-global-live-streaming-packager-cache.3qsdn.com	Responded	GitHub runner	2026-12-03		
 it	Kiss Kiss Napoli TV	1	58f12ffd2447a.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Kiss Kiss TV	1	58f12ffd2447a.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	L'altro Corriere TV	1	52ee6512fee4427889eba89957975fa0.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	L'altro Corriere TV	2	stream.cp.ets-sistemi.it:1936	No answer	GitHub runner	2026-12-03		
 it	LA7	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	LA7	2	d1chghleocc9sm.cloudfront.net	Responded	GitHub runner	2026-12-03		
-it	LA7	3	d3749synfikwkv.cloudfront.net	No answer	GitHub runner	2026-12-03		
+it	LA7	2	d1chghleocc9sm.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+it	LA7	3	d3749synfikwkv.cloudfront.net	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	La7 Cinema	1	102.129.186.182:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	La7 Cinema	2	viamotionhsi.netplus.ch	No answer	GitHub runner	2026-12-03		
+it	La7 Cinema	2	viamotionhsi.netplus.ch	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	LA7d	1	d15umi5iaezxgx.cloudfront.net	Access restricted	GitHub runner	2026-12-03		
 it	LA7d	2	d15umi5iaezxgx.cloudfront.net	Access restricted	GitHub runner	2026-12-03		
 it	La C TV	1	f5842579ff984c1c98d63b8d789673eb.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
@@ -162,8 +162,8 @@ it	m2o TV	1	4c4b867c89244861ac216426883d1ad0.msvdn.net	Responded	GitHub runner	2
 it	MadeinBO TV	1	srvx1.selftv.video	Responded	GitHub runner	2026-12-03		
 it	Maria Vision Italia	1	1601580044.rsc.cdn77.org	Responded	GitHub runner	2026-12-03		
 it	Mediaset Extra	1	r.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Mediaset Extra	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Mediaset Extra	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Mediaset Extra	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Mediaset Extra	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 it	Mediaset Italia	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	MediterraniaTV	1	59bb40cf810aa.streamlock.net:4443	No answer	GitHub runner	2026-12-03		
 it	Medjugorje Italia TV	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
@@ -173,7 +173,7 @@ it	Minformo TV	2	5db313b643fd8.streamlock.net:443	Responded	GitHub runner	2026-1
 it	Mr Bean Animated IT	1	amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
 it	Nautical Channel	1	a-cdn.klowdtv.com	Responded	GitHub runner	2026-12-03		
 it	Nove	1	streaming.aurora.enhanced.live	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Nove	2	amg16146-wbdi-amg16146c1-samsung-it-1831.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
+it	Nove	2	amg16146-wbdi-amg16146c1-samsung-it-1831.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
 it	NTN	1	stream4.xdevel.com	Access restricted	GitHub runner	2026-12-03		
 it	Odeon 24	1	streaming.softwarecreation.it	No answer	GitHub runner	2026-12-03		
 it	Odeon 24	2	5f11919dca3bd.streamlock.net	Failed	GitHub runner	2026-12-03		
@@ -252,38 +252,38 @@ it	Radiofreccia	1	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub ru
 it	Radiofreccia	2	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub runner	2026-12-03		
 it	Rai 1	1	team-tv.co:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai 1	2	r.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai 1	3	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
-it	Rai 1	4	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 1	5	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai 1	3	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+it	Rai 1	4	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 1	5	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai 2	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai 2	2	team-tv.co:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai 2	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 2	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai 2	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 2	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai 3	1	team-tv.co:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai 3	2	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
-it	Rai 3	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 3	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai 3	2	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+it	Rai 3	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 3	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai 3 BIS FJK	1	tgrfriulibis-live.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai 3 Friuli Venezia Giulia	1	tgrfriuli-live.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai 3 Trentino-Alto Adige Bolzano	1	tgrbolzano-live.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai 3 Trentino-Alto Adige Trento	1	tgrtrento-live.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai 4	1	mediapolisevent.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 4	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 4	3	team-tv.co:81	Failed	GitHub runner	2026-12-03		
-it	Rai 4	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai 4	1	mediapolisevent.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 4	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 4	3	team-tv.co:81	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+it	Rai 4	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai 5	1	team-tv.co:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai 5	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai 5	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
-it	Rai Gulp Ⓖ	1	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai Gulp Ⓖ	2	5.180.164.197:8080	No answer	GitHub runner	2026-12-03		
-it	Rai Gulp Ⓖ	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai 5	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai 5	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+it	Rai Gulp	1	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
+it	Rai Gulp	2	5.180.164.197:8080	No answer	GitHub runner	2026-12-03		
+it	Rai Gulp	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
 it	Rai Movie	1	team-tv.co:81	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rai Movie	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai Movie	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai Movie	2	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai Movie	3	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai News 24	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rai News 24	2	rainews1-live.akamaized.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
-it	Rai News 24	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
-it	Rai News 24	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03		
+it	Rai News 24	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai News 24	4	mediapolis.rai.it	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 it	Rai Premium	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	Rai Premium	2	95.141.36.9:8080	Access restricted	GitHub runner	2026-12-03		
 it	Rai Premium	3	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
@@ -306,8 +306,8 @@ it	Real Time	2	102.129.186.182:81	Responded	GitHub runner	2026-12-03	Responded	2
 it	Real Time	3	amg16146-wbdi-amg16146c2-samsung-it-1835.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
 it	ReggioTV	1	cdn10.streamshow.it	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rete 4	1	n-5-1.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Rete 4	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Rete 4	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Rete 4	2	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rete 4	3	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 it	Rete 8	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Rete 55	1	live1.giocabet.tv	Responded	GitHub runner	2026-12-03		
 it	Rete Biella TV	1	sb.top-ix.org	Responded	GitHub runner	2026-12-03		
@@ -328,7 +328,7 @@ it	RTL 102.5 Napule	1	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHu
 it	RTL 102.5 Traffic	1	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	RTL 102.5 Traffic	2	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub runner	2026-12-03		
 it	RTL 102.5 TV	1	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	RTM TV	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03	Responded	2026-12-03
+it	RTM TV	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	RTP	1	flash2.xdevel.com	Responded	GitHub runner	2026-12-03		
 it	RTTR Trento	1	5f204aff97bee.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	RTV38	1	845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
@@ -362,7 +362,7 @@ it	Teatro Tv	2	m.iostream.it	No answer	GitHub runner	2026-12-03
 it	Teenage Mutant Ninja Turtles	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 it	Tele Abruzzo	1	uk4.streamingpulse.com:1935	Responded	GitHub runner	2026-12-03		
 it	Tele Chiara	1	fms.tvavicenza.it:1935	Responded	GitHub runner	2026-12-03		
-it	Tele Liguria Sud	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03	Responded	2026-12-03
+it	Tele Liguria Sud	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Tele Liguria Sud	2	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Tele One 16	1	648026e87a75e.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Tele Pegaso Catania	1	flash2.xdevel.com	Failed	GitHub runner	2026-12-03		
@@ -409,10 +409,10 @@ it	Televallo	1	5cbd3bc28341f.streamlock.net:444	No answer	GitHub runner	2026-12-
 it	TeleVenezia	1	59d8c0cee6f3d.streamlock.net	No answer	GitHub runner	2026-12-03	No answer	2026-12-03
 it	TGCom24	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	The Pet Collective Italy	1	the-pet-collective-international-it.samsung.wurl.tv	Responded	GitHub runner	2026-12-03		
-it	TLT Molise	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Top Crime Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Top Crime Ⓖ	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Top Crime Ⓖ	3	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
+it	TLT Molise	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+it	Top Crime	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Top Crime	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Top Crime	3	live3-mediaset-it.akamaized.net	No answer	GitHub runner	2026-12-03		
 it	TR Sport	1	livetr.teleromagna.it	Responded	GitHub runner	2026-12-03		
 it	Trentino TV	1	5e73cf528f404.streamlock.net	No answer	GitHub runner	2026-12-03	No answer	2026-12-03
 it	TSN TeleSondrio News	1	59d8c0cee6f3d.streamlock.net	No answer	GitHub runner	2026-12-03	No answer	2026-12-03
@@ -434,7 +434,7 @@ it	TVRS	1	wms.shared.streamshow.it:1935	Failed	GitHub runner	2026-12-03
 it	Twentyseven	1	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
 it	Umbria TV	1	umbriatv.stream.rubidia.it:8083	Responded	GitHub runner	2026-12-03		
 it	UniNettuno University TV	1	stream6-rai-it.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-it	Value 24 TV	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03	Responded	2026-12-03
+it	Value 24 TV	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 it	Vera Tv	1	cdn9.streamshow.it	Responded	GitHub runner	2026-12-03		
 it	Vera Tv	2	wms.shared.streamshow.it	Failed	GitHub runner	2026-12-03		
 it	Video Rola	1	d3b2epqdk0p7vd.cloudfront.net	Access restricted	GitHub runner	2026-12-03		
@@ -442,23 +442,23 @@ it	Videolina Sardegna	1	livestreaming.videolina.it	No answer	GitHub runner	2026-
 it	Visual Radio	1	wms.shared.streamshow.it:1935	Failed	GitHub runner	2026-12-03		
 it	WaterBear	1	amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv	Responded	GitHub runner	2026-12-03		
 it	Wedding TV	1	stream.cp.ets-sistemi.it:1936	No answer	GitHub runner	2026-12-03		
-it	20 Mediaset Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	20 Mediaset Ⓖ	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	27 Twentyseven Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	La 5 Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	La 5 Ⓖ	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Focus Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Focus Ⓖ	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	20 Mediaset	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	20 Mediaset	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	27 Twentyseven	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	La 5	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	La 5	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Focus	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
+it	Focus	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
 it	RTL 102.5	1	dd782ed59e2a4e86aabf6fc508674b59.msvdn.net	Responded	GitHub runner	2026-12-03		
-it	TGCOM 24 Ⓖ	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	TGCOM 24 Ⓖ	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03		
-it	Rai Sport Ⓖ	1	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
+it	TGCOM 24	1	live02-seg.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	TGCOM 24	2	live03-col.msf.cdn.mediaset.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+it	Rai Sport	1	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
 it	Sportitalia Plus	1	sportsitalia-samsungitaly.amagi.tv	Responded	GitHub runner	2026-12-03		
 it	Travel TV	1	5a1178b42cc03.streamlock.net	Responded	GitHub runner	2026-12-03		
-it	Radio 105 TV Ⓖ	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	Radio 105 TV Ⓖ	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	R101 TV Ⓖ	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	R101 TV Ⓖ	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	Radio 105 TV	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	Radio 105 TV	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	R101 TV	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	R101 TV	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
 it	RadioItaliaTV	1	radioitaliatv.akamaized.net	Responded	GitHub runner	2026-12-03		
 it	Radio KISS KISS TV	1	kk.fluid.stream	Responded	GitHub runner	2026-12-03		
 it	Rai Radio 2 Visual Radio	1	mediapolis.rai.it	Access restricted	GitHub runner	2026-12-03		
@@ -471,15 +471,15 @@ it	Rai Italia Europa e Africa	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub r
 it	Rai Italia Nord America	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	Rai Italia Sud America	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
 it	Rai World Premium	1	d3k8wzt41aflvx.cloudfront.net	Responded	GitHub runner	2026-12-03		
-it	Radio Montecarlo TV Ⓖ	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	Radio Montecarlo TV Ⓖ	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	Virgin Radio TV Ⓖ	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
-it	Rai 4K Ⓖ	1	raievent10-elem-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
-it	Class CNBC Ⓖ	1	amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv	Responded	GitHub runner	2026-12-03		
+it	Radio Montecarlo TV	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	Radio Montecarlo TV	2	live03-col.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	Virgin Radio TV	1	live02-seg.msr.cdn.mediaset.net	Responded	GitHub runner	2026-12-03		
+it	Rai 4K	1	raievent10-elem-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
+it	Class CNBC	1	amg14891-amg14891c5-amgplt0020.playout.now3.amagi.tv	Responded	GitHub runner	2026-12-03		
 it	4 You Tv	1	streamsrv2.nets-sr.com:19360	Responded	GitHub runner	2026-12-03		
 it	Abc Tv	1	diretta.arcapuglia.it:8080	Failed	GitHub runner	2026-12-03		
 it	AB Channel	1	tsw.streamingwebtv24.it:1936	Failed	GitHub runner	2026-12-03		
-it	Alpauno	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Alpauno	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	AM Terni Television	1	stream9.xdevel.com	Responded	GitHub runner	2026-12-03		
 it	Antenna 3 Massa	1	media2021.rtvweb.com	No answer	GitHub runner	2026-12-03		
 it	Antenna 3 Veneto Nord Est	1	59d7d6f47d7fc.streamlock.net	Failed	GitHub runner	2026-12-03		
@@ -503,7 +503,7 @@ it	Cremona 1	1	cdn2.streamshow.it	Responded	GitHub runner	2026-12-03
 it	Cusano News 7	1	router.xdevel.com	Failed	GitHub runner	2026-12-03		
 it	Delta Tv	1	hbbtv-server.zivoli.it:8080	Responded	GitHub runner	2026-12-03		
 it	Di.Tv 92	1	media2021.rtvweb.com	No answer	GitHub runner	2026-12-03		
-it	Donna Shopping Tv	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Donna Shopping Tv	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Easy Tv Canale 190	1	diretta.arcapuglia.it:8080	Responded	GitHub runner	2026-12-03		
 it	Enjoy Television	1	str27.fluid.stream	Responded	GitHub runner	2026-12-03		
 it	EQUtv	1	ippicabetflag-live.morescreens.com	Access restricted	GitHub runner	2026-12-03		
@@ -519,7 +519,7 @@ it	Globus Television	1	cdn.cubws.com	Responded	GitHub runner	2026-12-03
 it	GS Channel	1	rst.saiuzwebnetwork.it:8081	Failed	GitHub runner	2026-12-03		
 it	Idea Plus	1	rst.saiuzwebnetwork.it:19360	Failed	GitHub runner	2026-12-03		
 it	il61	1	5a1178b42cc03.streamlock.net	Responded	GitHub runner	2026-12-03		
-it	Italia 8 Prestige	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Italia 8 Prestige	1	5f22d76e220e1.streamlock.net	Access restricted	GitHub runner	2026-12-03		
 it	Italia Channel	1	stream1.aswifi.it	Failed	GitHub runner	2026-12-03		
 it	La Tenda Tv	1	2-fss-1.streamhoster.com	Responded	GitHub runner	2026-12-03		
 it	Lab Tv	1	customer-yzibk50951uq418a.cloudflarestream.com	Responded	GitHub runner	2026-12-03		
@@ -527,14 +527,14 @@ it	Le Cronache Lucane Tv	1	stucazz.com:8888	Responded	GitHub runner	2026-12-03
 it	Love in Venice	1	59d7d6f47d7fc.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Lucania Tv	1	cdn15.streamshow.it	Failed	GitHub runner	2026-12-03		
 it	Maria Vision	1	1601580044.rsc.cdn77.org	Responded	GitHub runner	2026-12-03		
-it	Matrix Tv	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Matrix Tv	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Mediterranea Tv	1	stream10.xdevel.com	Failed	GitHub runner	2026-12-03		
 it	Medjugorje Tv Puglia	1	diretta.arcapuglia.it:8080	Failed	GitHub runner	2026-12-03		
 it	Motori Tv	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	NTI Canale 271	1	www.ntimedia.it	Failed	GitHub runner	2026-12-03		
 it	News24 City	1	dc3.telesveva.com:4433	No answer	GitHub runner	2026-12-03		
 it	Nuova Tv 1	1	nuovatv.net:8443	Responded	GitHub runner	2026-12-03		
-it	Nuova Tv 2	1	nuovatv.net:8443	Failed	GitHub runner	2026-12-03		
+it	Nuova Tv 2	1	nuovatv.net:8443	Responded	GitHub runner	2026-12-03		
 it	Nuvola Tv	1	stream.nuvola.tv:8181	Responded	GitHub runner	2026-12-03		
 it	Ofanto Tv	1	videostream.isgm.it:3276	No answer	GitHub runner	2026-12-03		
 it	Onda Tv Sicilia	1	5926fc9c7c5b2.streamlock.net	Responded	GitHub runner	2026-12-03		
@@ -568,7 +568,7 @@ it	Radio Televisione Sarda	1	stream.ejatv.com	Responded	GitHub runner	2026-12-03
 it	Radio Tivù Azzurra	1	video.azotosolutions.com:9553	Responded	GitHub runner	2026-12-03		
 it	Ran Friul	1	load-balancer.azotosolutions.com	Responded	GitHub runner	2026-12-03		
 it	RDE Tv	1	rst2.saiuzwebnetwork.it:8081	Failed	GitHub runner	2026-12-03		
-it	Rei Tv	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Rei Tv	1	5f22d76e220e1.streamlock.net	Access restricted	GitHub runner	2026-12-03		
 it	Rete 7 Tv	1	stream.ets-sistemi.it:2020	Responded	GitHub runner	2026-12-03		
 it	Rete 8 Sport	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Rete Mia	1	5db313b643fd8.streamlock.net	Responded	GitHub runner	2026-12-03		
@@ -582,11 +582,11 @@ it	RTN Napoli	1	rst2.saiuzwebnetwork.it:8081	Responded	GitHub runner	2026-12-03
 it	RTR99 Tv	1	5e73cf528f404.streamlock.net	No answer	GitHub runner	2026-12-03		
 it	Rtv 38 Toscana	1	845d8509d2cb4f249dd0b2ae5755b6c2.msvdn.net	Responded	GitHub runner	2026-12-03		
 it	SL 48 Tv	1	media.velcom.it:1935	No answer	GitHub runner	2026-12-03		
-it	ST Europe Channel	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	ST Europe Channel	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Sardegna 1	1	7e1cc2454f2242afabe05cc0a2f483cd.msvdn.net	No answer	GitHub runner	2026-12-03		
 it	Set Tv Cilento	1	stream1.aswifi.it	Responded	GitHub runner	2026-12-03		
 it	Sesta Rete	1	stream10.xdevel.com	Failed	GitHub runner	2026-12-03		
-it	Sicilia 24 Tv	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Sicilia 24 Tv	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Sicilia Tv	1	stream9.xdevel.com	Failed	GitHub runner	2026-12-03		
 it	Sienatv	1	router.xdevel.com	Responded	GitHub runner	2026-12-03		
 it	Stiletv	1	proxy.media.convergenze.it	Responded	GitHub runner	2026-12-03		
@@ -644,8 +644,8 @@ it	Tele Tutto 24	1	600f07e114306.streamlock.net	Failed	GitHub runner	2026-12-03
 it	Tele Venezia	1	59d7d6f47d7fc.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Tele Video Agrigento	1	59d7d6f47d7fc.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Tele8 Tv	1	57068da1deb21.streamlock.net	Responded	GitHub runner	2026-12-03		
-it	TeleAmbiente	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
-it	Telecampione	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	TeleAmbiente	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
+it	Telecampione	1	5f22d76e220e1.streamlock.net	Access restricted	GitHub runner	2026-12-03		
 it	Telecittà Padova	1	tango.wifi4all.it	No answer	GitHub runner	2026-12-03		
 it	Telecity Piemonte	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Telecity Valle D'Aosta	1	64b16f23efbee.streamlock.net	Responded	GitHub runner	2026-12-03		
@@ -656,9 +656,9 @@ it	Teleitalia 41	1	streaming.softwarecreation.it	No answer	GitHub runner	2026-12
 it	Teleleonessa	1	wms.shared.streamshow.it:1935	Responded	GitHub runner	2026-12-03		
 it	TeleRegione	1	streaming.softwarecreation.it	No answer	GitHub runner	2026-12-03		
 it	TeleRegione Color	1	live.antennasudwebtv.it:9443	No answer	GitHub runner	2026-12-03		
-it	TeleRegione Live	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	TeleRegione Live	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	TeleRent 7Gold	1	router.xdevel.com	Failed	GitHub runner	2026-12-03		
-it	Telereporter	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Telereporter	1	5f22d76e220e1.streamlock.net	Access restricted	GitHub runner	2026-12-03		
 it	TeleRomaDue	1	57068da1deb21.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Telesveva	1	dc3.telesveva.com:4433	No answer	GitHub runner	2026-12-03		
 it	Teleuniverso	1	stream.ets-sistemi.it:19360	Responded	GitHub runner	2026-12-03		
@@ -685,18 +685,18 @@ it	Video Star Tv Sicilia	1	stream9.xdevel.com	Failed	GitHub runner	2026-12-03
 it	Video Touring Tv	1	streamingvideo.auranex.cloud	No answer	GitHub runner	2026-12-03		
 it	Videonovara	1	ed04.top-ix.org	Responded	GitHub runner	2026-12-03		
 it	Videotelecarnia	1	rst2.saiuzwebnetwork.it:8081	Responded	GitHub runner	2026-12-03		
-it	Vintage Radio Tv	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
+it	Vintage Radio Tv	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Vuemme Tv	1	5db313b643fd8.streamlock.net	Failed	GitHub runner	2026-12-03		
 it	Webcom Tv	1	www.webcomiptv.it	No answer	GitHub runner	2026-12-03		
 it	WLTV	1	5db313b643fd8.streamlock.net	Responded	GitHub runner	2026-12-03		
 it	Yvii Tv	1	stream.wired-shop.com	No answer	GitHub runner	2026-12-03		
-it	Zerouno Tv Music	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
-it	Zerouno Tv News	1	5f22d76e220e1.streamlock.net	No answer	GitHub runner	2026-12-03		
-it	Radio Colonna Tv Ⓨ	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
-it	TRM h24 Ⓨ	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
-it	Euronews Italian Ⓨ	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
-it	Teleroma 56 Ⓣ	1	www.twitch.tv	Failed	GitHub runner	2026-12-03		
-it	TeleRadioStereo Ⓣ	1	www.twitch.tv	Failed	GitHub runner	2026-12-03		
+it	Zerouno Tv Music	1	5f22d76e220e1.streamlock.net	Failed	GitHub runner	2026-12-03		
+it	Zerouno Tv News	1	5f22d76e220e1.streamlock.net	Responded	GitHub runner	2026-12-03		
+it	Radio Colonna Tv	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
+it	TRM h24	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
+it	Euronews Italian	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
+it	Teleroma 56	1	www.twitch.tv	Failed	GitHub runner	2026-12-03		
+it	TeleRadioStereo	1	www.twitch.tv	Failed	GitHub runner	2026-12-03		
 it	Warner TV	1	amg16146-wbdi-amg16146c4-samsung-it-1837.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
 it	K2	1	amg16146-wbdi-amg16146c6-samsung-it-1839.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
 it	Frisbee	1	amg16146-wbdi-amg16146c7-samsung-it-1840.playouts.now.amagi.tv	No answer	GitHub runner	2026-12-03		
@@ -752,7 +752,7 @@ es	BBC Drama	1	amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv	Respon
 es	BCN Gospel TV	1	live1.ovalcast.com:3916	Responded	GitHub runner	2026-12-03		
 es	BDN	1	liveingesta318.cdnmedia.tv	Access restricted	GitHub runner	2026-12-03		
 es	Bob Esponja	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
-es	Boing	1	digisat.ddns.net:4022	Failed	GitHub runner	2026-12-03		
+es	Boing	1	digisat.ddns.net:4022	Responded	GitHub runner	2026-12-03		
 es	Boing	2	mdslivehls-i.akamaihd.net	Failed	GitHub runner	2026-12-03		
 es	BOM Cine	1	squirrel.cdn.plenitas.pro	Responded	GitHub runner	2026-12-03		
 es	BOM Cine	2	tsw.streamingwebtv24.it:1936	Access restricted	GitHub runner	2026-12-03		
@@ -791,8 +791,8 @@ es	Cine Friki	1	d2mr4fu91mjx9m.cloudfront.net	Responded	GitHub runner	2026-12-03
 es	Cine Western	1	d2nq34q0i1r3la.cloudfront.net	Responded	GitHub runner	2026-12-03		
 es	Ciudades del Ocio TV	1	cloudvideo.servers10.com:8081	Responded	GitHub runner	2026-12-03		
 es	Clan	1	lge-lgla2.otteravision.com	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	Clan	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
-es	Clan	3	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03		
+es	Clan	2	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	Clan	3	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	No answer	2026-12-03
 es	CMM TV	1	cdnapisec.kaltura.com	Failed	GitHub runner	2026-12-03		
 es	Comedia a lo bestia de Pluto TV	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 es	Condavision	1	5f71743aa95e4.streamlock.net:1936	Responded	GitHub runner	2026-12-03		
@@ -861,16 +861,16 @@ es	Intercomarcal TV	3	streamingtvi.gestec-video.com	Responded	GitHub runner	2026
 es	KinoKazka	1	stream.mcquack.net	Access restricted	GitHub runner	2026-12-03		
 es	KTO	1	live-kto.akamaized.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 es	La 1	1	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	La 1	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
-es	La 1	3	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
-es	La 1	4	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03		
+es	La 1	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	La 1	3	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	La 1	4	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	La 1 Canarias	1	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	La 1 Catalunya	1	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	La 2	1	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	La 2	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
-es	La 2	3	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
-es	La 2	4	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03		
-es	La 2 Canarias	1	ztnr.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	La 2	2	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	La 2	3	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	No answer	2026-12-03
+es	La 2	4	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	No answer	2026-12-03
+es	La 2 Canarias	1	ztnr.rtve.es	Responded	GitHub runner	2026-12-03	No answer	2026-12-03
 es	La 2 Canarias	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03		
 es	La 2 Catalunya	1	ztnr.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	La 8 Mediterraneo	1	newscript.gestec-video.com	Responded	GitHub runner	2026-12-03		
@@ -888,9 +888,9 @@ es	M95 Television Marbella	1	limited2.todostreaming.es	Responded	GitHub runner	2
 es	Maestrat TV	1	stream.maestrat.tv	Access restricted	GitHub runner	2026-12-03		
 es	Mataro Televisio	1	liveingesta318.cdnmedia.tv	Access restricted	GitHub runner	2026-12-03		
 es	Medium	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
-es	Mega	1	cdn.jsdelivr.net	Failed	GitHub runner	2026-12-03		
-es	Mega	2	ignac16.github.io	Failed	GitHub runner	2026-12-03		
-es	Mega	3	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03		
+es	Mega	1	cdn.jsdelivr.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Mega	2	ignac16.github.io	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Mega	3	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 es	Mijas 3.40TV	1	streaming004.gestec-video.com	Responded	GitHub runner	2026-12-03		
 es	Mirame TV	1	stream-us-east-1.getpublica.com	Responded	GitHub runner	2026-12-03		
 es	Molahits TV	1	ventdelnord.tv:8080	No answer	GitHub runner	2026-12-03		
@@ -902,8 +902,8 @@ es	NatureTime ES	1	shls-live-ak.akamaized.net	Responded	GitHub runner	2026-12-03
 es	Negocios TV	1	streaming013.gestec-video.com	Responded	GitHub runner	2026-12-03		
 es	Negocios TV	2	negociostv-negociostv-samsunges.amagi.tv	Responded	GitHub runner	2026-12-03		
 es	Nortevision	1	amaru.dyndns.org:8870	Responded	GitHub runner	2026-12-03		
-es	Nova	1	cdn.jsdelivr.net	Failed	GitHub runner	2026-12-03		
-es	Nova	2	ignac16.github.io	Failed	GitHub runner	2026-12-03		
+es	Nova	1	cdn.jsdelivr.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Nova	2	ignac16.github.io	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 es	Olympic Channel	1	ocshls-2-olympicchannel.akamaized.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 es	Onda 15 TV	1	cloudvideo.servers10.com:8081	Responded	GitHub runner	2026-12-03		
 es	Onda Algeciras	1	cloudtv.provideo.es	Responded	GitHub runner	2026-12-03		
@@ -987,11 +987,11 @@ es	Tele Elx	1	tvdirecto.teleelx.es	Responded	GitHub runner	2026-12-03
 es	Tele Safor	1	video.telesafor.com	Responded	GitHub runner	2026-12-03		
 es	TeleBilbao	1	player.telebilbao.es	Responded	GitHub runner	2026-12-03		
 es	TeleBilbao	2	tbilbo.dyndns.org	No answer	GitHub runner	2026-12-03		
-es	Teledeporte	1	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	Teledeporte	2	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03		
+es	Teledeporte	1	stream.ads.ottera.tv	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
+es	Teledeporte	2	rtvelivestream.rtve.es	Responded	GitHub runner	2026-12-03	No answer	2026-12-03
 es	Teleganes	1	nlb2-live.emitstream.com	Responded	GitHub runner	2026-12-03		
 es	Telemadrid	1	live.telemadrid.cross-media.es	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	Telemadrid	2	telemadrid-23-secure2.akamaized.net	Failed	GitHub runner	2026-12-03		
+es	Telemadrid	2	telemadrid-23-secure2.akamaized.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
 es	Teleonuba	1	5f71743aa95e4.streamlock.net:1936	Responded	GitHub runner	2026-12-03		
 es	TeleRibera	1	video1.lhdserver.es	No answer	GitHub runner	2026-12-03		
 es	TeleVigo	1	cloud.fastchannel.es	Responded	GitHub runner	2026-12-03		
@@ -1005,11 +1005,11 @@ es	The Pet Collective Spain	1	the-pet-collective-international-es.samsung.wurl.t
 es	Tito TV	1	cloud.tvomix.com	Responded	GitHub runner	2026-12-03		
 es	Todo Novelas	1	dtsszjrztq9ti.cloudfront.net	Responded	GitHub runner	2026-12-03		
 es	Trece	1	play.cdn.enetres.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-es	Trece	2	play.cdn.enetres.net	Responded	GitHub runner	2026-12-03		
+es	Trece	2	play.cdn.enetres.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	TV3	1	directes-tv-int-dev.3catdirectes.cat	Responded	GitHub runner	2026-12-03		
 es	TV3	2	directes3-tv-cat.3catdirectes.cat	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
-es	TV3Cat Ⓖ	1	directes3-tv-int.3catdirectes.cat	Responded	GitHub runner	2026-12-03		
-es	TV3Cat Ⓖ	2	directes3-tv-es.3catdirectes.cat	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+es	TV3Cat	1	directes3-tv-int.3catdirectes.cat	Responded	GitHub runner	2026-12-03		
+es	TV3Cat	2	directes3-tv-es.3catdirectes.cat	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 es	TV4 La Vall	1	valldeuxo.gestec-video.com	Responded	GitHub runner	2026-12-03		
 es	TV BRICS Spanish	1	espbrics.mediacdn.ru	Responded	GitHub runner	2026-12-03		
 es	TV Costa Brava	1	liveingesta318.cdnmedia.tv	Access restricted	GitHub runner	2026-12-03		
@@ -1045,30 +1045,30 @@ es	XPTV1	1	janus.xpbroadcasting.com:8443	Responded	GitHub runner	2026-12-03
 es	XPTV2	1	janus.xpbroadcasting.com:8443	Responded	GitHub runner	2026-12-03		
 es	XPTV US	1	janus.xpbroadcasting.com:8443	Responded	GitHub runner	2026-12-03		
 es	TVE Internacional Europe-Asia	1	rtvelivestream-rtveplayplus.rtve.es	Responded	GitHub runner	2026-12-03		
-es	Atreseries Ⓢ	1	181.78.109.48:8000	No answer	GitHub runner	2026-12-03		
-es	Divinity Ⓖ	1	directos.divinity.es	Access restricted	GitHub runner	2026-12-03		
-es	Energy Ⓖ	1	directos.energytv.es	Access restricted	GitHub runner	2026-12-03		
-es	Be Mad Ⓖ	1	directos.bemad.es	Access restricted	GitHub runner	2026-12-03		
+es	Atreseries	1	181.78.109.48:8000	No answer	GitHub runner	2026-12-03		
+es	Divinity	1	directos.divinity.es	Access restricted	GitHub runner	2026-12-03		
+es	Energy	1	directos.energytv.es	Access restricted	GitHub runner	2026-12-03		
+es	Be Mad	1	directos.bemad.es	Access restricted	GitHub runner	2026-12-03		
 es	Paramount Network	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 es	Euronews	1	69c8e7fb.wurl.com	Responded	GitHub runner	2026-12-03		
 es	Euronews	2	euronews-live-spa-es.fast.rakuten.tv	Failed	GitHub runner	2026-12-03		
 es	El País	1	d2epgk1fomaa1g.cloudfront.net	Responded	GitHub runner	2026-12-03		
-es	Antena 3	1	177.10.184.193:8000	No answer	GitHub runner	2026-12-03		
-es	Cuatro	1	livehlsdai-i.akamaihd.net	Failed	GitHub runner	2026-12-03		
-es	Telecinco	1	livehlsdai-i.akamaihd.net	Failed	GitHub runner	2026-12-03		
-es	La Sexta	1	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03		
-es	Neox Ⓢ	1	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03		
+es	Antena 3	1	177.10.184.193:8000	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Cuatro	1	livehlsdai-i.akamaihd.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Telecinco	1	livehlsdai-i.akamaihd.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	La Sexta	1	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03	Failed	2026-12-03
+es	Neox	1	a3live-lh.akamaihd.net	Failed	GitHub runner	2026-12-03		
 es	FDF	1	mdslivehls-i.akamaihd.net	Failed	GitHub runner	2026-12-03		
 es	La Otra	1	laotra-1-23-secure2.akamaized.net	Failed	GitHub runner	2026-12-03		
 es	Canal Sur Andalucía	1	live-24-canalsur.interactvty.pro	Responded	GitHub runner	2026-12-03		
 es	Canal Sur Andalucía	2	d4oe4cnrgi9c9.cloudfront.net	Failed	GitHub runner	2026-12-03		
-es	IB3 Global Ⓨ	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
+es	IB3 Global	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
 es	Canal Extremadura	1	d2ymuyhevki1a1.cloudfront.net	Responded	GitHub runner	2026-12-03		
-es	Aragón TV Ⓢ	1	cartv.streaming.aranova.es	No answer	GitHub runner	2026-12-03		
+es	Aragón TV	1	cartv.streaming.aranova.es	No answer	GitHub runner	2026-12-03		
 es	ETB1	1	multimedia.eitb.eus	Responded	GitHub runner	2026-12-03		
 es	ETB2	1	multimedia.eitb.eus	Responded	GitHub runner	2026-12-03		
 es	À Punt TV	1	bcovlive-a.akamaihd.net	Failed	GitHub runner	2026-12-03		
-es	7 Región de Murcia Ⓢ	1	rtv-murcia-live.globalmest.com	Access restricted	GitHub runner	2026-12-03		
+es	7 Región de Murcia	1	rtv-murcia-live.globalmest.com	Access restricted	GitHub runner	2026-12-03		
 es	Canal 4 Tenerife	1	videoserver.tmcreativos.com:19360	Responded	GitHub runner	2026-12-03		
 es	RNE Accesible	1	ztnr.rtve.es	Responded	GitHub runner	2026-12-03		
 es	24h	1	ztnr.rtve.es	Responded	GitHub runner	2026-12-03		
@@ -1235,7 +1235,7 @@ es	RTV Cardedeu	1	liveingesta318.cdnmedia.tv	Access restricted	GitHub runner	202
 es	Teleganés	1	live.emitstream.com	Responded	GitHub runner	2026-12-03		
 es	Déjate de Historias TV	1	limited44.todostreaming.es	Responded	GitHub runner	2026-12-03		
 es	iPROtv	1	59ec5453559f0.streamlock.net	Responded	GitHub runner	2026-12-03		
-es	Xaloa Telebista	1	streaming.mediacast.pro	Responded	GitHub runner	2026-12-03		
+es	Xaloa Telebista	1	streaming.mediacast.pro	Failed	GitHub runner	2026-12-03		
 es	Parlamento de Navarra	1	broadcasting.parlamentodenavarra.es	Responded	GitHub runner	2026-12-03		
 es	Parlamento de Navarra	2	broadcasting.parlamentodenavarra.es	Responded	GitHub runner	2026-12-03		
 es	Parlamento de Navarra	3	broadcasting.parlamentodenavarra.es	Responded	GitHub runner	2026-12-03		
@@ -1291,7 +1291,7 @@ es	TV5Monde Francia FR	1	ott.tv5monde.com	Access restricted	GitHub runner	2026-1
 es	Sportitalia IT	1	origin-001.streamup.eu	Responded	GitHub runner	2026-12-03		
 es	Sportitalia IT	2	origin-001.streamup.eu	Responded	GitHub runner	2026-12-03		
 es	Sportitalia IT	3	origin-001.streamup.eu	Responded	GitHub runner	2026-12-03		
-es	La7 Italia IT	1	d1chghleocc9sm.cloudfront.net	Responded	GitHub runner	2026-12-03		
+es	La7 Italia IT	1	d1chghleocc9sm.cloudfront.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 es	DW Alemania	1	dwamdstream104.akamaized.net	Responded	GitHub runner	2026-12-03		
 es	DW Alemania EN	1	dwamdstream102.akamaized.net	Responded	GitHub runner	2026-12-03		
 es	Tagesschau24 Alemania DE	1	tagesschau.akamaized.net	Responded	GitHub runner	2026-12-03		
@@ -1352,7 +1352,7 @@ es	TeleSUR Venezuela	1	mblesmain01.telesur.ultrabase.net	Responded	GitHub runner
 es	Globovisión Venezuela	1	59d39900ebfb8.streamlock.net	Responded	GitHub runner	2026-12-03		
 es	Ecuador TV	1	video-eu1.streamerr.co	Responded	GitHub runner	2026-12-03		
 es	Oromar TV Ecuador	1	stream.oromar.tv	Responded	GitHub runner	2026-12-03		
-es	Cubavisión TV Cuba	1	cdn.teveo.cu	Failed	GitHub runner	2026-12-03		
+es	Cubavisión TV Cuba	1	cdn.teveo.cu	Responded	GitHub runner	2026-12-03		
 es	Canal 6 Honduras	1	video.dataserv.cc:3910	Responded	GitHub runner	2026-12-03		
 es	Canal 11 Honduras	1	redirector.rudo.video	Responded	GitHub runner	2026-12-03		
 es	WTV Nicaragua	1	cloudvideo.servers10.com:8081	Responded	GitHub runner	2026-12-03		
@@ -1487,15 +1487,15 @@ uk	Auction Hunters GB	1	jmp2.uk	Responded	GitHub runner	2026-12-03
 uk	Autentic History	1	9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com	Responded	GitHub runner	2026-12-03		
 uk	Autentic Travel	1	cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com	Responded	GitHub runner	2026-12-03		
 uk	Avatar	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
-uk	BBC Alba Ⓖ	1	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
-uk	BBC Alba Ⓖ	2	cdn.stmify.com	Failed	GitHub runner	2026-12-03		
-uk	BBC Four Ⓖ	1	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
-uk	BBC Four Ⓖ	2	cdn.stmify.com	Failed	GitHub runner	2026-12-03		
+uk	BBC Alba	1	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
+uk	BBC Alba	2	cdn.stmify.com	Failed	GitHub runner	2026-12-03		
+uk	BBC Four	1	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
+uk	BBC Four	2	cdn.stmify.com	Failed	GitHub runner	2026-12-03		
 uk	BBC Four/CBeebies	1	193.46.58.239:8080	Access restricted	GitHub runner	2026-12-03		
 uk	BBC News UK	1	45.153.96.44:8001	No answer	GitHub runner	2026-12-03		
 uk	BBC News Pashto	1	vs-cmaf-pushb-ww.live.cf.md.bbci.co.uk	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 uk	BBC One	1	r.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-uk	BBC One	2	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
+uk	BBC One	2	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 uk	BBC One East	1	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC One East Midlands	1	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC One East Midlands	2	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
@@ -1548,7 +1548,7 @@ uk	BBC Scotland	2	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub ru
 uk	BBC Three	1	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC Three	2	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC Two	1	n-5-1.eu.cdn-redge.media	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-uk	BBC Two	2	vs-hls-push-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
+uk	BBC Two	2	vs-hls-push-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 uk	BBC Two Northern Ireland	1	vs-hls-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC Two Northern Ireland	2	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
 uk	BBC Two Wales	1	vs-cmaf-pushb-uk-live.akamaized.net	Access restricted	GitHub runner	2026-12-03		
@@ -1592,7 +1592,7 @@ uk	FIFA+ Women	1	cffda8ff.wurl.com	Responded	GitHub runner	2026-12-03
 uk	Foodxp	1	techtraveleat.in	Responded	GitHub runner	2026-12-03		
 uk	Garshom TV	1	j78dp856lq5r-hls-live.5centscdn.com	Failed	GitHub runner	2026-12-03		
 uk	GB News	1	live-gbnews.simplestreamcdn.com	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-uk	GB News	2	amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv	Responded	GitHub runner	2026-12-03		
+uk	GB News	2	amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv	Responded	GitHub runner	2026-12-03	Access restricted	2026-12-03
 uk	Gems TV	1	lo3.gemporia.com	Responded	GitHub runner	2026-12-03		
 uk	Geordie Shore GB	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
 uk	Get.factual	1	d1nhni5l2n8hjt.cloudfront.net	Responded	GitHub runner	2026-12-03		
@@ -1601,7 +1601,7 @@ uk	Ghost Hunters	1	amg00353-amg00353c30-samsung-au-3440.playouts.now.amagi.tv	Re
 uk	GOD TV	1	cdn.pishow.tv	Responded	GitHub runner	2026-12-03		
 uk	GREAT! movies	1	amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	GREAT! romance	1	amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
-uk	Hala London	1	halalondon-live.ercdn.net	Responded	GitHub runner	2026-12-03		
+uk	Hala London	1	halalondon-live.ercdn.net	Failed	GitHub runner	2026-12-03		
 uk	Hell's Kitchen	1	amg00654-itv-amg00654c1-samsung-au-1072.playouts.now.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	Hellenic TV	1	l5.cloudskep.com	Responded	GitHub runner	2026-12-03		
 uk	Highway to Heaven	1	jmp2.uk	Responded	GitHub runner	2026-12-03		
@@ -1753,30 +1753,30 @@ uk	Wild at Heart	1	jmp2.uk	Responded	GitHub runner	2026-12-03
 uk	Wonder	1	lds-wonder-rakuten.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	World Poker Tour UK	1	amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv	Responded	GitHub runner	2026-12-03		
 uk	Zee One	1	4bc5d2b3.wurl.com	Responded	GitHub runner	2026-12-03		
-uk	ITV 1	1	45.14.84.37	No answer	GitHub runner	2026-12-03		
-uk	STV Ⓖ	1	csm-e-stv-eb.tls1.yospace.com	Failed	GitHub runner	2026-12-03		
-uk	Channel 5 Ⓢ	1	193.46.58.239:8080	Access restricted	GitHub runner	2026-12-03		
+uk	ITV 1	1	45.14.84.37	No answer	GitHub runner	2026-12-03	Failed	2026-12-03
+uk	STV	1	csm-e-stv-eb.tls1.yospace.com	Failed	GitHub runner	2026-12-03		
+uk	Channel 5	1	193.46.58.239:8080	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
 uk	ITV 2	1	45.14.84.37	No answer	GitHub runner	2026-12-03		
 uk	ITV 3	1	45.14.84.37	No answer	GitHub runner	2026-12-03		
-uk	QVC UK Ⓢ	1	qvcuk-live.akamaized.net	Failed	GitHub runner	2026-12-03		
+uk	QVC UK	1	qvcuk-live.akamaized.net	Failed	GitHub runner	2026-12-03		
 uk	ITV 4	1	45.14.84.37	No answer	GitHub runner	2026-12-03		
 uk	Jewellery Maker	1	lo3.gemporia.com	Responded	GitHub runner	2026-12-03		
 uk	BBC News	1	vs-hls-push-ww-live.akamaized.net	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
 uk	Sky News	1	dash4.antik.sk	Responded	GitHub runner	2026-12-03	Responded	2026-12-03
-uk	Sky News	2	linear021-gb-hls1-prd-ak.cdn.skycdp.com	Access restricted	GitHub runner	2026-12-03		
-uk	France 24 Ⓨ	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
+uk	Sky News	2	linear021-gb-hls1-prd-ak.cdn.skycdp.com	Access restricted	GitHub runner	2026-12-03	Access restricted	2026-12-03
+uk	France 24	1	www.youtube.com	Failed	GitHub runner	2026-12-03		
 uk	Bloomberg TV	1	bloomberg.com	Responded	GitHub runner	2026-12-03		
 uk	NHK World Japan	1	master.nhkworld.jp	Responded	GitHub runner	2026-12-03		
 uk	Arirang World	1	amdlive.ctnd.com.edgesuite.net	Responded	GitHub runner	2026-12-03		
 uk	TRT World	1	dash2.antik.sk	Responded	GitHub runner	2026-12-03		
 uk	BBC Radio 1	1	lsn.lv	Responded	GitHub runner	2026-12-03		
-uk	BBC Radio 2	1	lsn.lv	Failed	GitHub runner	2026-12-03		
+uk	BBC Radio 2	1	lsn.lv	Responded	GitHub runner	2026-12-03		
 uk	BBC Radio 3	1	lsn.lv	Responded	GitHub runner	2026-12-03		
-uk	BBC Radio 4	1	lsn.lv	Responded	GitHub runner	2026-12-03		
+uk	BBC Radio 4	1	lsn.lv	Failed	GitHub runner	2026-12-03		
 uk	BBC Radio 5 Live	1	lsn.lv	Responded	GitHub runner	2026-12-03		
 uk	BBC Radio 6 Music	1	lsn.lv	Responded	GitHub runner	2026-12-03		
 uk	BBC Radio 1Xtra	1	lsn.lv	Failed	GitHub runner	2026-12-03		
-uk	BBC Radio 4 Extra	1	lsn.lv	Responded	GitHub runner	2026-12-03		
+uk	BBC Radio 4 Extra	1	lsn.lv	Failed	GitHub runner	2026-12-03		
 uk	BBC Radio 5 Sports Extra	1	lsn.lv	Failed	GitHub runner	2026-12-03		
 uk	BBC Asian Network	1	lsn.lv	Responded	GitHub runner	2026-12-03		
 uk	BBC World Service	1	a.files.bbci.co.uk	Responded	GitHub runner	2026-12-03		
