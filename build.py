@@ -19,6 +19,9 @@ TODAY = datetime.date.today().isoformat()
 MALTA_FILE = "checks_malta.json"   # results of the last run from a Malta connection
 # Channels filed under another country in iptv-org, or missing from the country list.
 EXTRA = {"es": ["24Horas.es", "24HorasCatalunya.es"], "uk": ["SkyNews.ie"]}
+# Feeds proven from Malta that the public lists have dropped; kept here so a channel does not vanish.
+MANUAL = {"it": [{"name": "Rai 5", "url": "http://team-tv.co:81/rai5/index.m3u8", "group": "", "tvgid": "",
+                  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png"}]}
 RENAME = {"TVMnews+": "TVM+", "One": "ONE"}
 
 # Pay-TV brands are left out; free-to-air and free ad-supported channels stay.
@@ -102,6 +105,8 @@ def main():
         want = EXTRA.get(code, [])
         seen = {i["url"] for i in items}
         items += [i for i in index if i["tvgid"].split("@")[0] in want and i["url"] not in seen]
+        seen = {i["url"] for i in items}
+        items += [dict(m, headers={}) for m in MANUAL.get(code, []) if m["url"] not in seen]
         items = [i for i in items if not PAY.search(i["name"])]
         if public:
             items = [i for i in items if shareable(i["url"])]

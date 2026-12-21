@@ -859,8 +859,8 @@
 },
 "7da2ce30d46e224b97572ed93092886fbc25fc9dbae5e4bb12440e2cbfa2a32e": {
 "status": "ok",
-"date": "2026-12-03",
-"evidence": "Malta (GO) full test: works"
+"date": "2026-12-21",
+"evidence": "Malta (GO) re-test 2026-12-21: segment downloaded and decoded, H.264 video + AAC audio"
 },
 "9696c4957bfcc6c3a0aafd1002a762cdf7409e050382192d73e49703326b3add": {
 "status": "ok",
@@ -1013,9 +1013,9 @@
 "evidence": "Malta (GO) full test: geo-blocked (403)"
 },
 "f00c166b5a87023de9a33ea2fe2d0f338cd58de1eb573966dbd94dafcd96f527": {
-"status": "failed",
-"date": "2026-12-03",
-"evidence": "Malta (GO) full test: dead (404)"
+"status": "ok",
+"date": "2026-12-21",
+"evidence": "Malta (GO) re-test 2026-12-21: segment downloaded and decoded, H.264 video + AAC audio"
 },
 "0b45309f25c569122b9f6035031e031a35090ec83c5bee4ec54f157c9baf2290": {
 "status": "ok",
